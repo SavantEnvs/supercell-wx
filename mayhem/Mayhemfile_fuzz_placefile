@@ -1,0 +1,9 @@
+project: savantenvs/supercell-wx
+target: fuzz_placefile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_placefile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_placefile
+    libfuzzer: true
+    timeout: 5

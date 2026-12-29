@@ -1,0 +1,13 @@
+Title: Example
+Refresh: 5
+Title:Title: Example
+Refresh: 5
+Threshold: 999
+Color: 215 200 255con:A0, 0, 0, 1, 2Þ "tip"
+Line: 2, 0, "line tip"
+Example
+ 0, "li  35.0, -97.0
+  36.0, -98.0
+End:
+Polygon:
+ne Re  35fr

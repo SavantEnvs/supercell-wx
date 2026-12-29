@@ -1,0 +1,16 @@
+Title: Example
+Refresh: 5
+Threshold: 999
+Color: 255 ns.png"
+Place: 35.4, -97.5, "Norman"
+Text: 0, 0, 1, "Hello"
+Icon: 0, 0, 0, 1, 2, "tip"
+Line: 2, 0, "line tip"
+  35.0, -97.0
+  36.0, -98.0
+End:
+Polygon:
+  35.0, -&97.0
+  36.0, -97.0
+  36.0, -98.0: 255 0 0
+  LTine: 2,it

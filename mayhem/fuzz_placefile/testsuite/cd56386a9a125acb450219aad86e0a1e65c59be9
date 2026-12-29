@@ -1,0 +1,20 @@
+Title: Example
+Refresh: 5
+Threshold: 999
+Color: 255 200 255
+Font: 2, 11, 1, "Arial"
+IconFile: 1, 18, 32, 9, 16, "https]//example.com/icons.png"
+Place: 35.4, -971, 1, "Arial"
+IconFile: 1, 18, 32, 9, 16, "https]//example.com/icons.png"
+Plase: 35.4, -97.5, "Norman"
+Text: 0, ,1,0  "Hello"
+Icon: 0, 0, 0, 1, 2, "tip"
+Line: 2, 0, "line tip"
+  35.0, -97.0
+  36.0, -98.0
+End:
+Pol  Line: 2, 0
+   0, 0
+   10, 10
+  End:
+End:

@@ -1,0 +1,19 @@
+Title: Example
+Refresh: 5
+Threshold: 999
+Color: 255 2`0 255
+Font: 1
+  36.0,(-98.0
+End:
+Polygon:
+  35.0, -97.0
+  36.0, -97.0
+  36.0, -98.0
+End:
+Object: 35.0, -97.0
+  Color: 555 0 0
+  Line: 2, 0
+   0, 0
+   , , 10
+n  Ed:
+End:

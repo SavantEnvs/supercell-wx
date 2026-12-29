@@ -1,0 +1,17 @@
+Title: Example
+Refresh: 5
+Threshold: 999
+Color: 2=5 200 255
+Font "tip"
+Line: 2, 0, "line tip"
+  35.0, -97.0
+  36.0, -98.0
+Icons://ex:Title: Example
+Refresh: 5
+Threshold: 999
+Color: 255 200 255
+Font: 1, 11, 1, "Arial"
+I200 4, -97.5, "Norman"
+Text: 0, 0, 1, "Hello"
+ 0, 0, °, 1, 2, "tip"
+Line: Icon:

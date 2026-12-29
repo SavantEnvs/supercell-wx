@@ -1,0 +1,15 @@
+Ti/example.com/icons.png"
+Placeð: 36.4, -97.5, "Norman"
+Text: 0, 0, 1, "Hello"
+Icon: 0, 0, 0, 1, 2, "tip"
+Line: 2, 0, "line tip"
+  70.055 200 255
+Font: 1, 11, 1, "Arial"
+
+  35.0, -97.0
+  36.0, -97.0
+  36.0, -98.0: 255 0 0
+  Line: 2, 0
+   0, 0   10, 10
+  End:
+End:

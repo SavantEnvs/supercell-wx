@@ -1,0 +1,25 @@
+Title: Example
+Refresh: 5
+Threshold: 999
+Color: 255 200 255
+Font: 1, 11, 1, "Arial"
+IconFile: 1, 18, 32, 9, 16, "ht97.5, "Norman"
+Text: 0, ,1,0  "Hello"
+Icon: 0, 0, 0, 1, 2, "tip"
+Line: 2, 0, "line tip"
+  35.0, -97.0
+  36.0, -98.0
+End:
+Polygon:
+  35.0, -97.0  36.0, -97tle: Example
+Refresh: 5
+Threshold: 9.0
+  36.0, -98.0
+End:
+Object: 35.0, -97.0
+  Color: 255 0 0
+  Line: 2, 0
+ Line:  0, 0
+   , , 10
+  End:
+End:
